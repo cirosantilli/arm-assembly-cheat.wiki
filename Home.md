@@ -1,1 +1,2 @@
+- 2019-02-25 https://firmwaresecurity.com/2019/02/25/x86-assembly-cheat-and-arm-assembly-cheat/
 - 2019-01-06: https://github.com/dodola starred, 4k followers
