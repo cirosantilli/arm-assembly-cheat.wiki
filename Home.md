@@ -1,2 +1,3 @@
+- 2019-03 http://ruby-x.org/arm/overview.html http://web.archive.org/web/20190403062632/http://ruby-x.org/arm/overview.html "Also a nice assembler hack overview by Ciro Santilli, which has a section on system calls and links to the SOURCE"
 - 2019-02-25 https://firmwaresecurity.com/2019/02/25/x86-assembly-cheat-and-arm-assembly-cheat/
 - 2019-01-06: https://github.com/dodola starred, 4k followers
